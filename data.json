@@ -1,0 +1,35 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "misamory1",
+      "email": "misamory1@seznam.cz",
+      "password": "bde1b1810938d8e218527a730a449c37:088110cd8bb71a032fcdfd57bd2a1da800a0bae07b677ec0eb254736b1911e3947ed2148928a9d717d29662fa63f2daa437bbe3aa7f5c8890e3483a1eb04cb79",
+      "displayName": "misamory1",
+      "bio": "",
+      "avatar": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBwUqGhYBu5m85jZk5Wc8xYtdUd1sMWrbVDzdZ6RPXuA&s=10",
+      "isAdmin": true,
+      "isBlocked": false,
+      "createdAt": "2026-12-10T13:41:19.738Z"
+    }
+  ],
+  "posts": [],
+  "likes": [],
+  "comments": [],
+  "follows": [],
+  "bookmarks": [],
+  "notifications": [],
+  "messages": [],
+  "reports": [],
+  "sessions": {
+    "16168c0d2c77341b1cf8e72d0c56f7effcf6d812fb3807de": 1
+  },
+  "counters": {
+    "user": 2,
+    "post": 2,
+    "comment": 1,
+    "notification": 1,
+    "message": 1,
+    "report": 1
+  }
+}
